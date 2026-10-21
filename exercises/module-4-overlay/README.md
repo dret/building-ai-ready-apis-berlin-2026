@@ -1,4 +1,4 @@
-# Module 3: Applying Governance with OpenAPI Overlay
+# Module 4: Applying Governance with OpenAPI Overlay
 
 **Duration:** ~20 minutes (Tasks 1–2) + ~10 minutes optional bonus  
 **Owner:** Frank Kilcommins  
@@ -35,7 +35,7 @@ Apply it now to see the result before writing your own:
 npm install -g @speclynx/cli
 
 # Run all CLI commands from this directory
-cd exercises/module-3-overlay
+cd exercises/module-4-overlay
 
 # Apply the overlay
 speclynx overlay apply audience-targeting.overlay.yaml book-catalog-with-internal.openapi.yaml \
@@ -143,7 +143,7 @@ After applying your Overlays, confirm the result is correct:
 ```bash
 # Should pass with no errors
 spectral lint book-catalog-governed.openapi.yaml \
-  --ruleset ../module-2-openapi-design/.spectral.yaml
+  --ruleset ../module-3-openapi-design/.spectral.yaml
 
 # The admin endpoints should be gone
 grep -c "operationId: createBook" book-catalog-governed.openapi.yaml   # should return 0
@@ -154,11 +154,11 @@ grep -c "operationId: createBook" book-catalog-governed.openapi.yaml   # should 
 ## Reference Solutions
 
 ```
-../../solutions/module-3/audience-targeting.overlay.yaml
-../../solutions/module-3/contact-license.overlay.yaml
-../../solutions/module-3/security-enforcement.overlay.yaml
-../../solutions/module-3/ai-annotations.overlay.yaml
-../../solutions/module-3/book-catalog-governed.openapi.yaml
+../../solutions/module-4/audience-targeting.overlay.yaml
+../../solutions/module-4/contact-license.overlay.yaml
+../../solutions/module-4/security-enforcement.overlay.yaml
+../../solutions/module-4/ai-annotations.overlay.yaml
+../../solutions/module-4/book-catalog-governed.openapi.yaml
 ```
 
 ---
@@ -170,11 +170,11 @@ grep -c "operationId: createBook" book-catalog-governed.openapi.yaml   # should 
 | [`book-catalog-with-internal.openapi.yaml`](./book-catalog-with-internal.openapi.yaml) | **Source spec** — the one you apply overlays to |
 | [`audience-targeting.overlay.yaml`](./audience-targeting.overlay.yaml) | Pre-provided working overlay (Quick Start example) |
 | [`governance-policies.md`](./governance-policies.md) | Governance policy requirements for Tasks 1–3 |
-| [`book-catalog-reference.openapi.yaml`](./book-catalog-reference.openapi.yaml) | Reference copy of the Module 2 solution (without internal endpoints) — for comparison only, not used in the exercise |
+| [`book-catalog-reference.openapi.yaml`](./book-catalog-reference.openapi.yaml) | Reference copy of the Module 3 solution (without internal endpoints) — for comparison only, not used in the exercise |
 | [`JUMP-IN.md`](./JUMP-IN.md) | 2-minute context for late arrivals |
 
 ---
 
 ## What You've Built
 
-The `book-catalog-governed.openapi.yaml` produced by applying all overlays is the starting point for **Module 4**, where you'll model a multi-step workflow spanning the Book Catalog API and a new Book Orders API.
+The `book-catalog-governed.openapi.yaml` produced by applying all overlays is the starting point for **Module 5**, where you'll model a multi-step workflow spanning the Book Catalog API and a new Book Orders API.

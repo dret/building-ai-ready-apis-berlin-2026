@@ -1,6 +1,6 @@
-# Module 4 — Jump In
+# Module 5 — Jump In
 
-Haven't done Modules 1–3? No problem. Everything you need is in this directory.
+Haven't done Modules 1–4? No problem. Everything you need is in this directory.
 
 ---
 
@@ -70,4 +70,4 @@ Outputs: `orderId`, `orderStatus`, `totalPaid`
 
 ## Reference Solution
 
-`../../solutions/module-4/book-platform.arazzo.yaml`
+`../../solutions/module-5/book-platform.arazzo.yaml`

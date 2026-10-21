@@ -1,7 +1,7 @@
-# Module 4 — Arazzo Workflow Specification
+# Module 5 — Arazzo Workflow Specification
 
 **Duration:** ~30 minutes  
-**Builds on:** Module 3 (the governed Book Catalog API spec)  
+**Builds on:** Module 4 (the governed Book Catalog API spec)  
 **Jump in?** See [JUMP-IN.md](./JUMP-IN.md)
 
 ---
@@ -25,7 +25,7 @@ The full workflow requirements are in [workflow-requirements.md](./workflow-requ
 
 | File | Purpose |
 |------|---------|
-| [`book-catalog-governed.openapi.yaml`](./book-catalog-governed.openapi.yaml) | Book Catalog API (governed output from Module 3) |
+| [`book-catalog-governed.openapi.yaml`](./book-catalog-governed.openapi.yaml) | Book Catalog API (governed output from Module 4) |
 | [`book-orders.openapi.yaml`](./book-orders.openapi.yaml) | Book Orders API |
 | [`workflow-requirements.md`](./workflow-requirements.md) | Detailed step-by-step requirements |
 | [`.spectral.yaml`](./.spectral.yaml) | Spectral ruleset for validating Arazzo specs |
@@ -249,7 +249,7 @@ The `{$expression}` syntax interpolates the expression value into a string.
 spectral lint book-purchase.arazzo.yaml --ruleset .spectral.yaml
 
 # Compare with reference solution
-diff book-purchase.arazzo.yaml ../../solutions/module-4/book-platform.arazzo.yaml
+diff book-purchase.arazzo.yaml ../../solutions/module-5/book-platform.arazzo.yaml
 ```
 
-The reference solution is at [`../../solutions/module-4/book-platform.arazzo.yaml`](../../solutions/module-4/book-platform.arazzo.yaml).
+The reference solution is at [`../../solutions/module-5/book-platform.arazzo.yaml`](../../solutions/module-5/book-platform.arazzo.yaml).

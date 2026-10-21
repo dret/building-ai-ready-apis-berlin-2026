@@ -82,7 +82,7 @@ possible (add descriptions to steps and the workflow).
 
 ## Step 4 — Compare with Reference Solution
 
-The reference solution is at `../../solutions/module-4/book-platform.arazzo.yaml`.
+The reference solution is at `../../solutions/module-5/book-platform.arazzo.yaml`.
 
 Key things to compare:
 - Runtime expression paths in `outputs` fields

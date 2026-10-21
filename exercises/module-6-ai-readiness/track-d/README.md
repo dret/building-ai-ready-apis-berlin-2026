@@ -104,17 +104,17 @@ propose changes, apply them, and re-score.
 
 ## Compare with Reference Solution
 
-The reference improved spec is at `../../../solutions/module-5/book-catalog-improved.openapi.yaml`.
+The reference improved spec is at `../../../solutions/module-6/book-catalog-improved.openapi.yaml`.
 
 ```bash
 jentic-api-scorecard score --detail dimensions \
-  ../../../solutions/module-5/book-catalog-improved.openapi.yaml
+  ../../../solutions/module-6/book-catalog-improved.openapi.yaml
 ```
 
 ```bash
 # See what changed between the governed and improved versions
 diff ../track-a/book-catalog-governed.openapi.yaml \
-  ../../../solutions/module-5/book-catalog-improved.openapi.yaml
+  ../../../solutions/module-6/book-catalog-improved.openapi.yaml
 ```
 
 ---

@@ -83,11 +83,11 @@ Discuss with your neighbour or note down:
 ## Compare with the Improved Version
 
 After completing this track, look at the reference solution in
-`../../../solutions/module-5/book-catalog-improved.openapi.yaml` and re-score it:
+`../../../solutions/module-6/book-catalog-improved.openapi.yaml` and re-score it:
 
 ```bash
 jentic-api-scorecard score --detail dimensions \
-  ../../../solutions/module-5/book-catalog-improved.openapi.yaml
+  ../../../solutions/module-6/book-catalog-improved.openapi.yaml
 ```
 
 What changed? What moved the score?

@@ -1,6 +1,6 @@
-# Module 5 — Jump In
+# Module 6 — Jump In
 
-Haven't done Modules 1–4? No problem. This module is self-contained.
+Haven't done Modules 1–5? No problem. This module is self-contained.
 
 ---
 

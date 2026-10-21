@@ -1,13 +1,13 @@
 # Workshop Plan: Building AI-Ready APIs with Agent Skills
 ## API Conference Berlin, November 20, 2026
 
-This document is the working plan for designing, building, and sequencing all exercises and supporting materials for the masterclass.
+This document is the working plan for designing, building, and sequencing all exercises and supporting materials for the workshop.
 
 ---
 
 ## 1. What We're Building
 
-Six module exercises (plus a new agent skills intro module) that:
+Seven modules (five with hands-on exercises, plus an agent skills intro as Module 2 and a closing session as Module 7) that:
 - Build progressively on a single running API scenario
 - Are individually self-contained (jump-in starter files per module)
 - Integrate agent skills (Claude Code + Jentic) as first-class tools
@@ -36,10 +36,10 @@ This keeps the domain familiar throughout. Attendees always know what they're wo
 
 | Source | Used for |
 |--------|---------|
-| Paris 2025 Exercises 1-3 | Module 2 (condensed into one multi-part exercise) |
-| Paris 2025 Exercise 5 | Module 3 (Overlay — extended with more governance rules) |
-| APIOps-AI-Ready-APIs | Module 5 (scoring + improvement with agent skills) |
-| describing-api-workflows-with-arazzo | Module 4 structure (BNPL → Book Platform scenario; Arazzo GPT stays; Itarazzo replaced by Jentic tooling) |
+| Paris 2025 Exercises 1-3 | Module 3 (condensed into one multi-part exercise) |
+| Paris 2025 Exercise 5 | Module 4 (Overlay — extended with more governance rules) |
+| APIOps-AI-Ready-APIs | Module 6 (scoring + improvement with agent skills) |
+| describing-api-workflows-with-arazzo | Module 5 structure (BNPL → Book Platform scenario; Arazzo GPT stays; Itarazzo replaced by Jentic tooling) |
 | berlin.xml presentation slides | Content alignment for all modules |
 
 ---
@@ -53,7 +53,7 @@ in exercises. No hands-on component — the goal is to establish a shared mental
 what skills are, how they extend Claude Code, how to invoke them, and what attendees
 will use them for during the day.
 
-Suggested placement: after Module 1 debrief, before Module 2 starts.
+Placement: this is Module 2, after Module 1 and before the OpenAPI module (Module 3). It has no exercise directory.
 
 Slide outline (7 slides):
 1. What is an agent skill? (extending Claude Code's capabilities)
@@ -62,17 +62,17 @@ Slide outline (7 slides):
 4. Skills vs. CLI: when to use which (interactive vs. scripted)
 5. Live demo — 60-second `jentic-api-scorecard` skill invocation
 6. What the skill knows that you don't have to tell it (the SKILL.md contract)
-7. Skills appear in Modules 2, 4, and 5 — today's agenda
+7. Skills appear in Modules 3, 5, and 6 — today's agenda
 
 Each exercise README documents which tool options are available (Claude Code skill,
 CLI, or web UI fallback) so attendees can choose their preferred path.
 
 Skills used across exercises:
-- `jentic-api-scorecard` — score any OpenAPI spec (Modules 2 and 5 — Tracks A, B, C)
-- `jentic-api-improve` — iteratively improve a spec based on Jentic AIR Framework diagnostics (Module 5 — Track D)
-- `jentic-workflows` — generate Arazzo from natural language goal (Module 4 option)
-- Arazzo GPT — alternative to `jentic-workflows` for Arazzo generation (Module 4 option)
-- A workshop-local `api-design-assistant` skill concept is included in Module 2 as a SKILL.md
+- `jentic-api-scorecard` — score any OpenAPI spec (Modules 3 and 6 — Tracks A, B, C)
+- `jentic-api-improve` — iteratively improve a spec based on Jentic AIR Framework diagnostics (Module 6 — Track D)
+- `jentic-workflows` — generate Arazzo from natural language goal (Module 5 option)
+- Arazzo GPT — alternative to `jentic-workflows` for Arazzo generation (Module 5 option)
+- A workshop-local `api-design-assistant` skill concept is included in Module 3 as a SKILL.md
 
 ---
 
@@ -90,7 +90,7 @@ Given a raw, incomplete `book-catalog.openapi.yaml`, participants:
    - What missing information creates security or safety gaps
 3. Discuss findings as a group (plenary debrief)
 
-This exercise is deliberately analytical (no tooling required) and sets the motivation for Modules 2–5.
+This exercise is deliberately analytical (no tooling required) and sets the motivation for Modules 3–6.
 
 Jump-in condition: Self-contained — the worksheet and spec are fully provided.
 
@@ -102,7 +102,7 @@ Deliverables to create:
 
 ---
 
-### Module 2 Exercise: Designing Governed API Specifications with OpenAPI
+### Module 3 Exercise: Designing Governed API Specifications with OpenAPI
 **Owner:** Erik  
 **Duration:** ~45 min  
 **Builds on:** Module 1 findings (the same spec, now improved)
@@ -127,20 +127,20 @@ Run Spectral against the spec using the provided ruleset.
 Jump-in condition: Provided skeleton spec + system prompt. Reference solution provided.
 
 Deliverables to create:
-- `exercises/module-2-openapi-design/README.md` — instructions for all three parts
-- `exercises/module-2-openapi-design/user-story.md` — Book Platform user story
-- `exercises/module-2-openapi-design/system-prompts/openapi-creation-or-modification.md` — adapted from Paris
-- `exercises/module-2-openapi-design/book-catalog-skeleton.openapi.yaml` — starter file
-- `exercises/module-2-openapi-design/.spectral.yaml` — linting ruleset (extended)
-- `exercises/module-2-openapi-design/JUMP-IN.md` — context + reference solution pointer
-- `solutions/module-2/book-catalog.openapi.yaml` — reference solution
+- `exercises/module-3-openapi-design/README.md` — instructions for all three parts
+- `exercises/module-3-openapi-design/user-story.md` — Book Platform user story
+- `exercises/module-3-openapi-design/system-prompts/openapi-creation-or-modification.md` — adapted from Paris
+- `exercises/module-3-openapi-design/book-catalog-skeleton.openapi.yaml` — starter file
+- `exercises/module-3-openapi-design/.spectral.yaml` — linting ruleset (extended)
+- `exercises/module-3-openapi-design/JUMP-IN.md` — context + reference solution pointer
+- `solutions/module-3/book-catalog.openapi.yaml` — reference solution
 
 ---
 
-### Module 3 Exercise: Applying Governance with OpenAPI Overlay
+### Module 4 Exercise: Applying Governance with OpenAPI Overlay
 **Owner:** Frank  
 **Duration:** ~35 min  
-**Builds on:** Module 2 output (or reference solution)
+**Builds on:** Module 3 output (or reference solution)
 
 Exercise: **"Governance Without Touching the Source"**  
 Apply an Overlay to the Book Catalog API that enforces governance policies without modifying the original spec.
@@ -154,25 +154,25 @@ Tasks:
 Tools: Speakeasy Overlay Playground (web, no install) or Overlay CLI  
 Validation: Run the result through Spectral to confirm governance is applied correctly
 
-Jump-in condition: Reference solution from Module 2 provided as starter. Each overlay task is independently completable.
+Jump-in condition: Reference solution from Module 3 provided as starter. Each overlay task is independently completable.
 
 Deliverables to create:
-- `exercises/module-3-overlay/README.md` — instructions for all overlay tasks
-- `exercises/module-3-overlay/book-catalog-reference.openapi.yaml` — copy of Module 2 reference solution (jump-in starter)
-- `exercises/module-3-overlay/governance-policies.md` — description of the policies to enforce
-- `exercises/module-3-overlay/book-catalog-internal.openapi.yaml` — version with internal endpoints (for task 1)
-- `exercises/module-3-overlay/JUMP-IN.md`
-- `solutions/module-3/audience-targeting.overlay.yaml`
-- `solutions/module-3/contact-license.overlay.yaml`
-- `solutions/module-3/security-enforcement.overlay.yaml`
-- `solutions/module-3/book-catalog-governed.openapi.yaml` — final governed spec
+- `exercises/module-4-overlay/README.md` — instructions for all overlay tasks
+- `exercises/module-4-overlay/book-catalog-reference.openapi.yaml` — copy of Module 3 reference solution (jump-in starter)
+- `exercises/module-4-overlay/governance-policies.md` — description of the policies to enforce
+- `exercises/module-4-overlay/book-catalog-internal.openapi.yaml` — version with internal endpoints (for task 1)
+- `exercises/module-4-overlay/JUMP-IN.md`
+- `solutions/module-4/audience-targeting.overlay.yaml`
+- `solutions/module-4/contact-license.overlay.yaml`
+- `solutions/module-4/security-enforcement.overlay.yaml`
+- `solutions/module-4/book-catalog-governed.openapi.yaml` — final governed spec
 
 ---
 
-### Module 4 Exercise: Modeling API Workflows with Arazzo
+### Module 5 Exercise: Modeling API Workflows with Arazzo
 **Owner:** Frank  
 **Duration:** ~45 min  
-**Builds on:** Module 3 output (the governed Book Catalog API) + a new Book Orders API
+**Builds on:** Module 4 output (the governed Book Catalog API) + a new Book Orders API
 
 Exercise: **"Describe the Workflow Before the Agent Guesses It"**  
 Model a multi-step workflow: a customer discovers a book, checks availability, and completes a purchase.
@@ -190,18 +190,18 @@ Steps:
 Jump-in condition: Both OpenAPI specs + workflow requirements doc provided. Participants can start from the GPT generation step without doing earlier modules.
 
 Deliverables to create:
-- `exercises/module-4-arazzo/README.md` — instructions
-- `exercises/module-4-arazzo/book-catalog-governed.openapi.yaml` — copy of Module 3 reference solution
-- `exercises/module-4-arazzo/book-orders.openapi.yaml` — new spec to create (availability, order, confirmation endpoints)
-- `exercises/module-4-arazzo/workflow-requirements.md` — natural language description of the 3-step workflow for the GPT prompt
-- `exercises/module-4-arazzo/.spectral.yaml` — ruleset extending `spectral:arazzo`
-- `exercises/module-4-arazzo/arazzo-gpt-prompt.md` — suggested prompt for Arazzo GPT
-- `exercises/module-4-arazzo/JUMP-IN.md`
-- `solutions/module-4/book-platform.arazzo.yaml` — reference solution
+- `exercises/module-5-arazzo/README.md` — instructions
+- `exercises/module-5-arazzo/book-catalog-governed.openapi.yaml` — copy of Module 4 reference solution
+- `exercises/module-5-arazzo/book-orders.openapi.yaml` — new spec to create (availability, order, confirmation endpoints)
+- `exercises/module-5-arazzo/workflow-requirements.md` — natural language description of the 3-step workflow for the GPT prompt
+- `exercises/module-5-arazzo/.spectral.yaml` — ruleset extending `spectral:arazzo`
+- `exercises/module-5-arazzo/arazzo-gpt-prompt.md` — suggested prompt for Arazzo GPT
+- `exercises/module-5-arazzo/JUMP-IN.md`
+- `solutions/module-5/book-platform.arazzo.yaml` — reference solution
 
 ---
 
-### Module 5 Exercise: Designing AI-Ready API Ecosystems
+### Module 6 Exercise: Designing AI-Ready API Ecosystems
 **Owner:** Frank  
 **Duration:** ~60 min (can run in parallel tracks)  
 **Builds on:** All previous modules; introduces agent skills as core tooling
@@ -211,7 +211,7 @@ Exercise: **"Measure, Diagnose, Improve"**
 Four tracks (participants choose based on interest/time):
 
 **Track A — Score Your Workshop API via CLI (15 min)**  
-Score the Book Catalog API from Module 2/3 directly from the terminal:
+Score the Book Catalog API from Module 3/4 directly from the terminal:
 - `jentic-api-scorecard score --detail dimensions book-catalog-governed.openapi.yaml`
 - Review all 6 Jentic AIR Framework dimensions, identify weakest areas
 - Compare with the reference improved spec
@@ -241,12 +241,12 @@ All tracks conclude with a plenary: what patterns emerged? What's the ROI story?
 Jump-in condition: All needed files (sample APIs, CLI instructions, agent skill setup) are fully self-contained.
 
 Deliverables to create:
-- `exercises/module-5-ai-readiness/README.md` — instructions for all three tracks
-- `exercises/module-5-ai-readiness/track-a/` — Book Catalog API + scoring instructions
-- `exercises/module-5-ai-readiness/track-b/` — sample real-world APIs (Slack, Shopify, Spotify, Petstore copies from APIOps repo)
-- `exercises/module-5-ai-readiness/track-c/` — improvement guide + agent skill instructions
-- `exercises/module-5-ai-readiness/JUMP-IN.md`
-- `exercises/module-5-ai-readiness/jairf-quick-reference.md` — cheat sheet of 6 dimensions + highest-impact fixes per dimension
+- `exercises/module-6-ai-readiness/README.md` — instructions for all three tracks
+- `exercises/module-6-ai-readiness/track-a/` — Book Catalog API + scoring instructions
+- `exercises/module-6-ai-readiness/track-b/` — sample real-world APIs (Slack, Shopify, Spotify, Petstore copies from APIOps repo)
+- `exercises/module-6-ai-readiness/track-c/` — improvement guide + agent skill instructions
+- `exercises/module-6-ai-readiness/JUMP-IN.md`
+- `exercises/module-6-ai-readiness/jairf-quick-reference.md` — cheat sheet of 6 dimensions + highest-impact fixes per dimension
 
 ---
 
@@ -272,16 +272,16 @@ Every module is self-contained via:
 solutions/
 ├── module-1/
 │   └── risk-mapping-completed.md
-├── module-2/
-│   └── book-catalog.openapi.yaml
 ├── module-3/
+│   └── book-catalog.openapi.yaml
+├── module-4/
 │   ├── audience-targeting.overlay.yaml
 │   ├── contact-license.overlay.yaml
 │   ├── security-enforcement.overlay.yaml
 │   └── book-catalog-governed.openapi.yaml
-├── module-4/
+├── module-5/
 │   └── book-platform.arazzo.yaml
-└── module-5/
+└── module-6/
     ├── book-catalog-improved.openapi.yaml
     └── improvement-summary.md
 ```
@@ -291,25 +291,24 @@ solutions/
 ## 7. Work Breakdown — What Needs to Be Created
 
 ### New content (no prior source)
-- `exercises/module-0-agent-skills/` — entirely new
-- `exercises/module-4-arazzo/book-orders.openapi.yaml` — new API spec
+- `exercises/module-5-arazzo/book-orders.openapi.yaml` — new API spec
 - `exercises/module-1-ai-usage/book-catalog-raw.openapi.yaml` — intentionally incomplete spec
 - `exercises/module-1-ai-usage/risk-mapping-worksheet.md` — new worksheet
 - All `JUMP-IN.md` files
 
 ### Adapted from Paris 2025
-- `exercises/module-2-openapi-design/system-prompts/openapi-creation-or-modification.md` — update for Book Platform domain + OpenAPI 3.1.2
-- `exercises/module-2-openapi-design/user-story.md` — replace NYT books story with Book Platform story
-- `exercises/module-2-openapi-design/book-catalog-skeleton.openapi.yaml` — replace Paris skeleton
-- `exercises/module-2-openapi-design/.spectral.yaml` — extend Paris ruleset with ARAX rules
-- `exercises/module-3-overlay/` — extend Paris Exercise 5 with more governance tasks
+- `exercises/module-3-openapi-design/system-prompts/openapi-creation-or-modification.md` — update for Book Platform domain + OpenAPI 3.1.2
+- `exercises/module-3-openapi-design/user-story.md` — replace NYT books story with Book Platform story
+- `exercises/module-3-openapi-design/book-catalog-skeleton.openapi.yaml` — replace Paris skeleton
+- `exercises/module-3-openapi-design/.spectral.yaml` — extend Paris ruleset with ARAX rules
+- `exercises/module-4-overlay/` — extend Paris Exercise 5 with more governance tasks
 
 ### Adapted from APIOps-AI-Ready-APIs
-- `exercises/module-5-ai-readiness/track-b/` — copy sample APIs (Petstore, Spotify, Slack, Shopify)
-- `exercises/module-5-ai-readiness/jairf-quick-reference.md` — distill from APIOps README
+- `exercises/module-6-ai-readiness/track-b/` — copy sample APIs (Petstore, Spotify, Slack, Shopify)
+- `exercises/module-6-ai-readiness/jairf-quick-reference.md` — distill from APIOps README
 
 ### Adapted from describing-api-workflows-with-arazzo
-- `exercises/module-4-arazzo/` structure and flow (step-by-step Arazzo design process)
+- `exercises/module-5-arazzo/` structure and flow (step-by-step Arazzo design process)
 - Replace BNPL domain → Book Platform
 - Replace Itarazzo → Jentic Arazzo tooling
 - Retain Arazzo GPT + Spectral validation steps
@@ -325,10 +324,10 @@ solutions/
 
 1. `setup/prerequisites.md` — needed first so we can test as we build
 2. Book Platform API specs (`book-catalog-raw.openapi.yaml`, `book-catalog-skeleton.openapi.yaml`, `book-orders.openapi.yaml`)
-3. Module 2 exercise (condensed Paris 1-3) + reference solution
-4. Module 3 exercise (Overlay) + reference solution
-5. Module 4 exercise (Arazzo) + reference solution
-6. Module 5 exercise (AI-readiness + agent skills) + reference solutions
+3. Module 3 exercise (condensed Paris 1-3) + reference solution
+4. Module 4 exercise (Overlay) + reference solution
+5. Module 5 exercise (Arazzo) + reference solution
+6. Module 6 exercise (AI-readiness + agent skills) + reference solutions
 7. Module 1 exercise (risk mapping worksheet — needs finished spec to draw from)
-8. Agent skills presentation slides (depends on knowing which skills are used in Modules 2, 4, 5)
+8. Agent skills presentation slides (depends on knowing which skills are used in Modules 3, 5, 6)
 9. `SCHEDULE.md`, `JUMP-IN-GUIDE.md`, per-module `JUMP-IN.md` files

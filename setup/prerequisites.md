@@ -35,7 +35,7 @@ Download from https://docs.docker.com/get-docker/.
 
 ## 3. Spectral CLI
 
-Required for: Modules 2, 4 (linting OpenAPI and Arazzo specs)
+Required for: Modules 3, 5 (linting OpenAPI and Arazzo specs)
 
 ```bash
 npm install -g @stoplight/spectral-cli@latest
@@ -51,7 +51,7 @@ spectral lint --help
 
 ## 4. @speclynx/cli
 
-Required for: Module 3 (applying OpenAPI Overlay files from the CLI)
+Required for: Module 4 (applying OpenAPI Overlay files from the CLI)
 
 ```bash
 npm install -g @speclynx/cli
@@ -67,7 +67,7 @@ speclynx --help
 
 ## 5. Jentic API Scorecard CLI
 
-Required for: Module 5 (AI-readiness scoring)
+Required for: Module 6 (AI-readiness scoring)
 
 ```bash
 npm install -g @jentic/api-scorecard-cli@latest
@@ -127,7 +127,7 @@ This opens a browser for authentication. Complete it before the session.
 /plugin install api-improve@jentic-api-scorecard
 ```
 
-**Optional — jentic-workflows skill (Module 4 Path B):**
+**Optional — jentic-workflows skill (Module 5 Path B):**
 
 The `jentic-workflows` skill is distributed from the `jentic/jentic-skills` GitHub repository.
 Inside a Claude Code session, run:
@@ -157,9 +157,9 @@ cd building-ai-ready-apis-berlin-2026
 
 ---
 
-## 8. Arazzo GPT Access (Module 4 option)
+## 8. Arazzo GPT Access (Module 5 option)
 
-If you plan to use the Arazzo GPT for Module 4:
+If you plan to use the Arazzo GPT for Module 5:
 
 - You need a **ChatGPT account** (free tier works)
 - The GPT is at: https://chatgpt.com/g/g-cM6GmgDXr-arazzo-specification

@@ -107,7 +107,7 @@ speclynx overlay apply my-overlay.yaml book-catalog-with-internal.openapi.yaml \
 After applying your Overlay, validate the result:
 ```bash
 spectral lint book-catalog-governed.openapi.yaml \
-  --ruleset ../module-2-openapi-design/.spectral.yaml
+  --ruleset ../module-3-openapi-design/.spectral.yaml
 ```
 
 The governed output should pass all Spectral rules and should no longer contain the admin endpoints.

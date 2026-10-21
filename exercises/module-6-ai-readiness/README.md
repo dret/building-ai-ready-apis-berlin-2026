@@ -1,7 +1,7 @@
-# Module 5 — AI-Ready API Ecosystems
+# Module 6 — AI-Ready API Ecosystems
 
 **Duration:** ~30 minutes  
-**Builds on:** Module 4 (or use any OpenAPI description you have)  
+**Builds on:** Module 5 (or use any OpenAPI description you have)  
 **Jump in?** See [JUMP-IN.md](./JUMP-IN.md)
 
 ---

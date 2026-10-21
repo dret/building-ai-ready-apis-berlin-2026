@@ -1,4 +1,4 @@
-# Module 5 Improvement Summary
+# Module 6 Improvement Summary
 ## What Changed in the Improved Book Catalog API
 
 This document summarises the specific changes made to `book-catalog-improved.openapi.yaml`
@@ -123,12 +123,12 @@ ARAX (description quality) may also improve due to the richer usage notes.
 
 ## What Was Intentionally NOT Changed
 
-- **Response schemas** — not changed; the schema design was already agent-ready from Module 2
-- **Error responses** — RFC 9457 Problem Details were already in place from Module 2
-- **Security scheme** — already well-documented from Module 2
-- **Summaries and descriptions on operations** — already complete from Module 2
-- **Examples** — already present and valid from Module 2
+- **Response schemas** — not changed; the schema design was already agent-ready from Module 3
+- **Error responses** — RFC 9457 Problem Details were already in place from Module 3
+- **Security scheme** — already well-documented from Module 3
+- **Summaries and descriptions on operations** — already complete from Module 3
+- **Examples** — already present and valid from Module 3
 
-This illustrates an important point: the Module 2/3 spec was already strong on FC, DX, and SEC.
+This illustrates an important point: the Module 3/4 spec was already strong on FC, DX, and SEC.
 The improvements were targeted at AID and AU — the discoverability and navigation dimensions
 that are often overlooked even in well-designed specs.

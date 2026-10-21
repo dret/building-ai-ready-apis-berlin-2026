@@ -81,7 +81,7 @@ fi
 if [[ -n "${JENTIC_API_KEY:-}" ]]; then
   echo "$PASS  JENTIC_API_KEY is set"
 else
-  echo "$WARN  JENTIC_API_KEY not set — needed for Module 5 (local file scoring)"
+  echo "$WARN  JENTIC_API_KEY not set — needed for Module 6 (local file scoring)"
   echo "       Get a free key at https://jentic.com/scorecard?tab=api-keys"
   echo "       Then: export JENTIC_API_KEY=your-key-here"
 fi

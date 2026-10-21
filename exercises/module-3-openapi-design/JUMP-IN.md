@@ -1,4 +1,4 @@
-# Module 2 — Jump-In Guide
+# Module 3 — Jump-In Guide
 
 **Arriving mid-workshop? Start here.**
 
@@ -25,4 +25,4 @@ You'll design an OpenAPI 3.1.2 specification for a Book Catalog API that is safe
 ## Reference Solution
 
 If you want to see a completed spec to orient yourself:  
-`../../solutions/module-2/book-catalog.openapi.yaml`
+`../../solutions/module-3/book-catalog.openapi.yaml`

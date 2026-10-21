@@ -20,6 +20,6 @@ Scan the spec and complete just **Section 3: Missing Information** in the worksh
 ## Connection to the Workshop
 
 The problems you find here are exactly what the rest of the workshop teaches you to fix:
-- Module 2 fixes ambiguity and missing information (better OpenAPI design)
-- Module 3 fixes governance gaps (Overlay)
-- Module 5 measures and scores these dimensions (Jentic AI-Readiness)
+- Module 3 fixes ambiguity and missing information (better OpenAPI design)
+- Module 4 fixes governance gaps (Overlay)
+- Module 6 measures and scores these dimensions (Jentic AI-Readiness)

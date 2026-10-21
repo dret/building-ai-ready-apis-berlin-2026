@@ -1,4 +1,4 @@
-# Module 3 — Jump-In Guide
+# Module 4 — Jump-In Guide
 
 **Arriving mid-workshop? Start here.**
 
@@ -27,7 +27,7 @@ A working overlay is already provided. Apply it to see Overlay in action before 
 
 **CLI:**
 ```bash
-cd exercises/module-3-overlay
+cd exercises/module-4-overlay
 speclynx overlay apply audience-targeting.overlay.yaml book-catalog-with-internal.openapi.yaml \
   --output book-catalog-governed.openapi.yaml
 ```
@@ -36,4 +36,4 @@ Then follow `README.md` Tasks 1–3 to write the remaining overlays yourself.
 
 ## Reference Solutions
 
-`../../solutions/module-3/` contains completed Overlay files and the final governed spec.
+`../../solutions/module-4/` contains completed Overlay files and the final governed spec.

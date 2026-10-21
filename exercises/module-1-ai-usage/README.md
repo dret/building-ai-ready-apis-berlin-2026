@@ -49,6 +49,6 @@ After the group discussion, we'll share findings. Key themes to watch for:
 
 ---
 
-## Connection to Module 2
+## Connection to Module 3
 
-The issues you identify here are exactly what the system prompt and design guidelines in Module 2 are built to prevent. When you design the Book Catalog API in the next module, you'll be solving the problems you just mapped.
+The issues you identify here are exactly what the system prompt and design guidelines in Module 3 are built to prevent. When you design the Book Catalog API in Module 3, you'll be solving the problems you just mapped.

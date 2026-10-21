@@ -1,4 +1,4 @@
-# Module 2: Designing Governed API Specifications with OpenAPI
+# Module 3: Designing Governed API Specifications with OpenAPI
 
 **Duration:** ~30 minutes  
 **Owner:** Erik Wilde  / Frank
@@ -44,8 +44,8 @@ Choose one option:
 ### Option 3: Claude Code Agent Skill
 If you're using Claude Code:
 ```
-Design a Book Catalog API using the user story in exercises/module-2-openapi-design/user-story.md
-and the design guidelines in exercises/module-2-openapi-design/system-prompts/openapi-design-assistant.md.
+Design a Book Catalog API using the user story in exercises/module-3-openapi-design/user-story.md
+and the design guidelines in exercises/module-3-openapi-design/system-prompts/openapi-design-assistant.md.
 Generate a complete OpenAPI 3.1.2 YAML spec.
 ```
 
@@ -125,7 +125,7 @@ Start with [`.spectral.yaml`](./.spectral.yaml) to catch structural errors first
 Warnings are important for AI-readiness but errors are blockers. Aim to clear errors first, then address warnings.
 
 ### Optional: Quick pre-score
-If you want to see your AI-readiness score before the Module 5 deep-dive:
+If you want to see your AI-readiness score before the Module 6 deep-dive:
 
 Head to [https://jentic.com/scorecard](https://jentic.com/scorecard), and drop in your OpenAPI YAML file.
 
@@ -146,7 +146,7 @@ A well-completed spec will have:
 
 ## Reference Solution
 
-If you get stuck or want to compare: [`../../solutions/module-2/book-catalog.openapi.yaml`](../../solutions/module-2/book-catalog.openapi.yaml)
+If you get stuck or want to compare: [`../../solutions/module-3/book-catalog.openapi.yaml`](../../solutions/module-3/book-catalog.openapi.yaml)
 
 Try to complete the exercise first — the solution is most valuable as a comparison, not a shortcut.
 
@@ -154,4 +154,4 @@ Try to complete the exercise first — the solution is most valuable as a compar
 
 ## Moving On
 
-Your `book-catalog.openapi.yaml` feeds directly into **Module 3**, where you'll apply governance policies to it using OpenAPI Overlay — without modifying this file.
+Your `book-catalog.openapi.yaml` feeds directly into **Module 4**, where you'll apply governance policies to it using OpenAPI Overlay — without modifying this file.
