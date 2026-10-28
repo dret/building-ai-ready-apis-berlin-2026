@@ -23,5 +23,5 @@ Materials for the "Architecting AI-Ready APIs with Agent Skills" Workshop
 | 13:30–14:40 | [Module 5: Modeling API Workflows with Arazzo](http://dret.net/lectures/apicon-berlin-2026/arazzo) | Frank | [Exercise 5](./exercises/module-5-arazzo/) |
 | 14:40–15:00 | Break | — | — |
 | 15:00–15:45 | [Module 6: Designing AI-Ready API Ecosystems](http://dret.net/lectures/apicon-berlin-2026/api-ecosystems) | Frank | [Exercise 6](./exercises/module-6-ai-readiness/) |
-| 15:45–16:15 | [Module 7: Building APIs in the Age of AI](http://dret.net/lectures/apicon-berlin-2026/api-implementation) | Erik | — |
+| 15:45–16:15 | [Module 7: Composable APIs in the Age of AI](http://dret.net/lectures/apicon-berlin-2026/composable-apis) | Erik | — |
 | 16:15–16:30 | Wrap-up / Takeaways / Q&A / Open Discussion | Both | — |
