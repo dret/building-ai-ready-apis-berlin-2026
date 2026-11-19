@@ -2,7 +2,6 @@
 
 **Duration:** ~30 minutes  
 **Builds on:** Module 4 (the governed Book Catalog API spec)  
-**Jump in?** See [JUMP-IN.md](./JUMP-IN.md)
 
 ---
 
@@ -66,7 +65,7 @@ Choose **one** of these paths:
 
 ### Path A — Arazzo Specification GPT
 
-Use the [Arazzo Specification Custom GPT](https://chatgpt.com/g/g-cM6GmgDXr-arazzo-specification)
+Use the [Arazzo Specification Custom GPT](https://chatgpt.com/g/g-cM6GmgDXr-arazzo-specification) or your LLM of choice
 with the ready-made prompt in [`arazzo-gpt-prompt.md`](./arazzo-gpt-prompt.md).
 
 > **Before the session:** Verify you can access the GPT link above — it requires a ChatGPT
@@ -170,7 +169,7 @@ Load your spec into the [Arazzo UI](https://arazzo-ui.jentic.com/) to see the wo
 3. Confirm all five steps appear in the correct order
 4. Check that the data-flow edges between steps are visible (inputs → step → outputs)
 
-This is a useful sanity check before the review discussion — if a step is missing or disconnected, it usually points to a runtime expression typo or a missing `outputs` declaration.
+This is a useful sanity check before the review discussion — if a step is missing or disconnected, it usually points to a runtime expression typo or a missing `outputs` declaration. Arazzo UI also now validates the Arazzo document too.
 
 **Want to share or document the workflow?** Load the spec into [jentic.com/arazzo-editor](https://jentic.com/arazzo-editor) and use the export options to download the rendered workflow as Markdown or HTML.
 

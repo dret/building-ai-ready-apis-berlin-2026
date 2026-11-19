@@ -1,10 +1,5 @@
 # Workshop Prerequisites
 
-**Do this before arriving.** The tools below require downloads and first-run
-initialization that should not be done on conference WiFi.
-
-**Estimated setup time:** 15–20 minutes
-
 ---
 
 ## 1. Node.js 20 LTS or newer

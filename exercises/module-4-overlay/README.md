@@ -1,6 +1,6 @@
 # Module 4: Applying Governance with OpenAPI Overlay
 
-**Duration:** ~20 minutes (Tasks 1–2) + ~10 minutes optional bonus  
+**Duration:** ~20-25 minutes (Tasks 1–2) 
 **Owner:** Frank Kilcommins  
 
 ## Objective

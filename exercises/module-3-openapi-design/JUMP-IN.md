@@ -17,7 +17,7 @@ You'll design an OpenAPI 3.1.2 specification for a Book Catalog API that is safe
 
 ## Quickest Path (10 minutes)
 
-1. Skip Part A — use the skeleton: `book-catalog-skeleton.openapi.yaml`
+1. Skip Part A — use the skeleton: `book-catalog-skeleton.openapi.yaml` (do this if you don't have LLM access)
 2. Fill in at least 3 of the `# TODO` description fields
 3. Run `spectral lint book-catalog-skeleton.openapi.yaml --ruleset .spectral.yaml`
 4. See what errors and warnings appear — this gives you the feel for Part C

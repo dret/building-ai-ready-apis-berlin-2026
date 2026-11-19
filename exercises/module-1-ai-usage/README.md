@@ -1,6 +1,6 @@
 # Module 1: Understanding AI-Driven API Usage
 
-**Duration:** ~20 minutes  
+**Duration:** ~15-20 minutes  
 **Owner:** Erik Wilde  
 
 ## Objective

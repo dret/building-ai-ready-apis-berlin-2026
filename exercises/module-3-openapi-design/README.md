@@ -1,6 +1,6 @@
 # Module 3: Designing Governed API Specifications with OpenAPI
 
-**Duration:** ~30 minutes  
+**Duration:** ~20-30 minutes  
 **Owner:** Erik Wilde  / Frank
 
 ## Objective
