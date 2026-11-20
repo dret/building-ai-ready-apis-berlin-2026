@@ -41,14 +41,6 @@ Choose one option:
 3. Use [`user-story.md`](./user-story.md) and [`system-prompts/openapi-design-assistant.md`](./system-prompts/openapi-design-assistant.md) for guidance
 4. Save as `book-catalog.openapi.yaml`
 
-### Option 3: Claude Code Agent Skill
-If you're using Claude Code:
-```
-Design a Book Catalog API using the user story in exercises/module-3-openapi-design/user-story.md
-and the design guidelines in exercises/module-3-openapi-design/system-prompts/openapi-design-assistant.md.
-Generate a complete OpenAPI 3.1.2 YAML spec.
-```
-
 ---
 
 ## Part B — Validate (10 min)
