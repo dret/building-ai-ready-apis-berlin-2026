@@ -16,6 +16,7 @@ You will examine a real (but deliberately rough) API specification and map out t
 Open [`book-catalog-raw.openapi.yaml`](./book-catalog-raw.openapi.yaml). This is a first-draft version of the Book Catalog API — the kind of spec that often gets auto-generated or written quickly without governance.
 
 Read through it once before starting the worksheet. Notice:
+- If you prefer not looking at raw YAML, you can use a visual OpenAPI editor such as [Swagger Editor](https://editor.swagger.io/)
 - What the API claims to do
 - How it's structured
 - What information is present vs. missing
