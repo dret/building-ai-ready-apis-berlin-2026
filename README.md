@@ -15,7 +15,7 @@ Materials for the "Architecting AI-Ready APIs with Agent Skills" Workshop
 |------|---------|------|----------|
 | 9:00–9:20 | [Opening, Welcome, and Why AI Changes API Design](http://dret.net/lectures/apicon-berlin-2026/intro) | Both | — |
 | 9:20–10:00 | [Module 1: Understanding AI-Driven API Usage](http://dret.net/lectures/apicon-berlin-2026/ai-api-usage) | Erik | [Exercise 1](./exercises/module-1-ai-usage/) |
-| 10:00–10:30 | [Module 2: Introduction to Agent Skills](http://dret.net/lectures/apicon-berlin-2026/agent-skills) | Both | — |
+| 10:00–10:30 | [Module 2: Introduction to Agent Skills](http://dret.net/lectures/apicon-berlin-2026/agent-skills) | Frank | — |
 | 10:30–10:50 | Break | — | — |
 | 10:50–11:50 | [Module 3: Designing Governed API Specifications with OpenAPI](http://dret.net/lectures/apicon-berlin-2026/openapi) | Erik | [Exercise 3](./exercises/module-3-openapi-design/) |
 | 11:50–12:30 | [Module 4: Applying Governance with OpenAPI Overlay](http://dret.net/lectures/apicon-berlin-2026/overlay) | Frank | [Exercise 4](./exercises/module-4-overlay/) |
